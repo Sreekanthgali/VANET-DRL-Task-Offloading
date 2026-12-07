@@ -1,0 +1,4 @@
+,Local Execution,Static Offloading,Greedy Heuristic,Proposed DQN Framework
+Low (20 Veh),72.0,85.0,90.0,98.5
+Medium (50 Veh),60.0,72.0,78.0,95.2
+High (100 Veh),45.0,55.0,62.0,89.4
